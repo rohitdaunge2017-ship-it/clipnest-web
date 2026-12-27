@@ -1,0 +1,9 @@
+{
+  "name": "ClipNest \u2014 Text Copy Manager",
+  "short_name": "ClipNest",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#0b1020",
+  "theme_color": "#101426",
+  "description": "A private local-first manager for numbered TXT files."
+}
